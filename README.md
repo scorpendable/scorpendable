@@ -4,6 +4,8 @@ hihi! i'm scorpendable, but just call me scor cause scorpendables my full legal 
 <br/>
 im a minor and i associate myself with alot of fictional characters<br/>
 <br/>
+i can get REALLY possessive of my favourite characters sometimes so im sososo sorry if i seem a bit meaner if youre in the same cos its not personal<br/>
+<br/>
 <details>
 <summary>yumelist</summary>
 ginger (dandy's world) - candysharing<br/>
