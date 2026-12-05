@@ -8,7 +8,7 @@ i can get REALLY possessive of my favourite characters sometimes so im sososo so
 <br/>
 <details>
 <summary>yumelist</summary>
-ginger (dandy's world) - candysharing<br/>
+ginger (dandy's world) - candysharing (sharing, but can get jealous of doubles)<br/>
 mr. puzzles (smg4/cav) - mirrorsharing<br/>
 alma (doors) - mirrorsharing<br/>
 dessa (dandy's world) - mirrorsharing<br/>
